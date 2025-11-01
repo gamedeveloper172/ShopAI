@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "212578064389",
+    "project_id": "shopconnect-e0555",
+    "storage_bucket": "shopconnect-e0555.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:212578064389:android:ad91ab7260a559a822646c",
+        "android_client_info": {
+          "package_name": "com.example.shopconnect"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "212578064389-0m0dccfmullarslo1gph0q3knkfho3b2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4bCA-Cx9D_gCjmZzSPTTL3xvFTkCb9v8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "212578064389-0m0dccfmullarslo1gph0q3knkfho3b2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "212578064389-gap829r04i6mkgr7q41327cr7rvubtj1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.shopconnect"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
